@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nelus</title>
+  <!-- Font Awesome voor iconen -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+      color: #003366;
+    }
+
+    header {
+      background-color: #3399ff;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2em;
+    }
+
+    nav {
+      background-color: #003366;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 25px;
+      margin: 5px;
+      display: flex;
+      align-items: center;
+      border-radius: 5px;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    nav a i {
+      margin-right: 8px;
+    }
+
+    nav a:hover {
+      background-color: #3399ff;
+    }
+
+    main {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    section {
+      margin-bottom: 60px;
+    }
+
+    section h2 {
+      color: #003366;
+      margin-bottom: 20px;
+    }
+
+    section p {
+      max-width: 700px;
+      margin: 0 auto 20px auto;
+      line-height: 1.6;
+    }
+
+    .button {
+      background-color: #3399ff;
+      color: white;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: 0.3s;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    .button:hover {
+      background-color: #003366;
+    }
+
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nelus</h1>
+    <p>Overzichtelijk, modern en gebruiksvriendelijk</p>
+  </header>
+
+  <nav>
+    <a href="#home"><i class="fas fa-home"></i>Home</a>
+    <a href="#over"><i class="fas fa-info-circle"></i>Over</a>
+    <a href="#contact"><i class="fas fa-envelope"></i>Contact</a>
+  </nav>
+
+  <main>
+    <section id="home">
+      <h2>Welkom bij Nelus</h2>
+      <p>Nelus is een moderne website ontworpen om informatie duidelijk en snel toegankelijk te maken. Met een overzichtelijke lay-out en interactieve knoppen vind je snel wat je zoekt.</p>
+      <a href="#contact" class="button"><i class="fas fa-phone"></i>Neem contact op</a>
+    </section>
+
+    <section id="over">
+      <h2>Over Nelus</h2>
+      <p>Onze missie is om een eenvoudige, professionele en gebruiksvriendelijke ervaring te bieden. Blauwe en witte kleuren zorgen voor een rustige uitstraling en een moderne uitstraling.</p>
+      <a href="#home" class="button"><i class="fas fa-arrow-up"></i>Terug naar Home</a>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Heb je vragen of wil je meer informatie? Stuur een e-mail naar <a href="mailto:info@nelus.nl">info@nelus.nl</a> of bel 06-12345678. We helpen je graag!</p>
+      <a href="mailto:info@nelus.nl" class="button"><i class="fas fa-envelope"></i>Stuur een e-mail</a>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Nelus. Alle rechten voorbehouden.
+  </footer>
+
+</body>
+</html>
